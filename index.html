@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Map Project</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin=""/>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans" rel="stylesheet">  
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+
+    <script src="./leaflet.motion.js"></script>
+    <!--https://github.com/Igor-Vladyka/leaflet.motion-->
+  </head>
+  <body>
+    <div id="map">
+      
+    </div>
+    <button id="browse-button">Browse data</button>
+    <div class="leaflet-top leaflet-right">
+      <div id="browse-panel" class="browse-panel">
+
+        <div id="migration-list" class="migration-list-class">
+          <h2 id="migration-title">Animal Tracking Data</h2>
+          <div id="migration-list-buttons">
+            <h3 id="migration-loading">Loading...</h3>
+          </div>
+        </div>
+        <div id="migration-focus" class="migration-focus-class">
+          <div id="migration-focus-top">
+            <button id="migration-focus-back">Back</button>
+            <button id="migration-focus-close">Close</button>
+          </div>
+          <h2 id="migration-focus-title"></h2>
+          <h3 id="migration-focus-id"></h3>
+          <h3 id="migration-focus-sensor"></h3>
+          <h3 id="migration-focus-loading">Loading...</h3>
+          <h3 id="migration-focus-individual-number"></h3>
+          <h3 id="migration-focus-individual-id"></h3>
+          <h3 id="migration-focus-individual-species"></h3>
+          <img id="migration-focus-image" data-name=""></img>
+          <p id="migration-focus-individual-time-start"></p>
+          <p id="migration-focus-individual-time-end"></p>
+          <p id="migration-focus-individual-time-current"></p>
+          <button id="migration-focus-previous">Previous Individual</button>
+          <button id="migration-focus-next">Next Individual</button>
+          <button id="migration-focus-start">Start</button>
+          <button id="migration-focus-start-all">Start All</button>
+          <button id="migration-focus-pause">Pause</button>
+          <button id="migration-focus-stop">Stop</button>
+          <button id="migration-focus-time-slow">Slower</button>
+          <button id="migration-focus-time-fast">Faster</button>
+          <p>Speed sped up by:</p>
+          <p id="migration-focus-time">100000</p>
+          <p id="migration-focus-speed-alert">Faster speeds might actually be slower because of lag.</p>
+        </div>
+      </div>
+      
+  
+    </div>
+    <script src="map.js"></script>
+    
+    
+  </body>
+</html>
